@@ -16727,3 +16727,105 @@ REF_DATE,GEO,DGUID,Components,Unit of measure,UOM,UOM_ID,SCALAR_FACTOR,SCALAR_ID
 2026-08,Canada,2016A000011124,"Outstanding balances, business loans, loans to individuals and others for business purposes",Interest rate,Percent,239,units,0,v122667824,1.50.2,4.74,,,,2
 2026-08,Canada,2016A000011124,"Outstanding balances, business loans, non-residential mortgages",Dollars,Dollars,81,millions,6,v122667774,1.51.1,102667,,,,0
 2026-08,Canada,2016A000011124,"Outstanding balances, business loans, non-residential mortgages",Interest rate,Percent,239,units,0,v122667825,1.51.2,4.82,,,,2
+2026-09,Canada,2016A000011124,"Total, funds advanced, residential mortgages, insured",Dollars,Dollars,81,millions,6,v122667724,1.1.1,8549,,,,0
+2026-09,Canada,2016A000011124,"Total, funds advanced, residential mortgages, insured",Interest rate,Percent,239,units,0,v122667775,1.1.2,4.19,,,,2
+2026-09,Canada,2016A000011124,"Variable rate, funds advanced, residential mortgages, insured",Dollars,Dollars,81,millions,6,v122667725,1.2.1,3045,,,,0
+2026-09,Canada,2016A000011124,"Variable rate, funds advanced, residential mortgages, insured",Interest rate,Percent,239,units,0,v122667776,1.2.2,3.75,,,,2
+2026-09,Canada,2016A000011124,"Fixed rate, funds advanced, residential mortgages, insured, less than 1  year",Dollars,Dollars,81,millions,6,v122667726,1.3.1,454,,,,0
+2026-09,Canada,2016A000011124,"Fixed rate, funds advanced, residential mortgages, insured, less than 1  year",Interest rate,Percent,239,units,0,v122667777,1.3.2,7.36,,,,2
+2026-09,Canada,2016A000011124,"Fixed rate, funds advanced, residential mortgages, insured, from 1  to less than 3 years",Dollars,Dollars,81,millions,6,v122667727,1.4.1,656,,,,0
+2026-09,Canada,2016A000011124,"Fixed rate, funds advanced, residential mortgages, insured, from 1  to less than 3 years",Interest rate,Percent,239,units,0,v122667778,1.4.2,4.62,,,,2
+2026-09,Canada,2016A000011124,"Fixed rate, funds advanced, residential mortgages, insured, from 3 to less than 5 years",Dollars,Dollars,81,millions,6,v122667728,1.5.1,2917,,,,0
+2026-09,Canada,2016A000011124,"Fixed rate, funds advanced, residential mortgages, insured, from 3 to less than 5 years",Interest rate,Percent,239,units,0,v122667779,1.5.2,4.08,,,,2
+2026-09,Canada,2016A000011124,"Fixed rate, funds advanced, residential mortgages, insured, 5 years and more",Dollars,Dollars,81,millions,6,v122667729,1.6.1,1478,,,,0
+2026-09,Canada,2016A000011124,"Fixed rate, funds advanced, residential mortgages, insured, 5 years and more",Interest rate,Percent,239,units,0,v122667780,1.6.2,4.15,,,,2
+2026-09,Canada,2016A000011124,"Total, funds advanced, residential mortgages, uninsured",Dollars,Dollars,81,millions,6,v122667730,1.7.1,38118,,,,0
+2026-09,Canada,2016A000011124,"Total, funds advanced, residential mortgages, uninsured",Interest rate,Percent,239,units,0,v122667781,1.7.2,4.35,,,,2
+2026-09,Canada,2016A000011124,"Variable rate, funds advanced, residential mortgages, uninsured",Dollars,Dollars,81,millions,6,v122667731,1.8.1,17220,,,,0
+2026-09,Canada,2016A000011124,"Variable rate, funds advanced, residential mortgages, uninsured",Interest rate,Percent,239,units,0,v122667782,1.8.2,3.89,,,,2
+2026-09,Canada,2016A000011124,"Fixed rate, funds advanced, residential mortgages, uninsured, less than 1 year",Dollars,Dollars,81,millions,6,v122667732,1.9.1,1510,,,,0
+2026-09,Canada,2016A000011124,"Fixed rate, funds advanced, residential mortgages, uninsured, less than 1 year",Interest rate,Percent,239,units,0,v122667783,1.9.2,7.23,,,,2
+2026-09,Canada,2016A000011124,"Fixed rate, funds advanced, residential mortgages, uninsured, from 1 to less than 3 years",Dollars,Dollars,81,millions,6,v122667733,1.10.1,5309,,,,0
+2026-09,Canada,2016A000011124,"Fixed rate, funds advanced, residential mortgages, uninsured, from 1 to less than 3 years",Interest rate,Percent,239,units,0,v122667784,1.10.2,5.19,,,,2
+2026-09,Canada,2016A000011124,"Fixed rate, funds advanced, residential mortgages, uninsured, from 3 to less than 5 years",Dollars,Dollars,81,millions,6,v122667734,1.11.1,11549,,,,0
+2026-09,Canada,2016A000011124,"Fixed rate, funds advanced, residential mortgages, uninsured, from 3 to less than 5 years",Interest rate,Percent,239,units,0,v122667785,1.11.2,4.20,,,,2
+2026-09,Canada,2016A000011124,"Fixed rate, funds advanced, residential mortgages, uninsured, 5 years and more",Dollars,Dollars,81,millions,6,v122667735,1.12.1,2530,,,,0
+2026-09,Canada,2016A000011124,"Fixed rate, funds advanced, residential mortgages, uninsured, 5 years and more",Interest rate,Percent,239,units,0,v122667786,1.12.2,4.66,,,,2
+2026-09,Canada,2016A000011124,"Total, outstanding balances, residential mortgages, insured",Dollars,Dollars,81,millions,6,v122667736,1.13.1,377510,,,,0
+2026-09,Canada,2016A000011124,"Total, outstanding balances, residential mortgages, insured",Interest rate,Percent,239,units,0,v122667787,1.13.2,4.02,,,,2
+2026-09,Canada,2016A000011124,"Variable rate, outstanding balances, residential mortgages, insured",Dollars,Dollars,81,millions,6,v122667737,1.14.1,89867,,,,0
+2026-09,Canada,2016A000011124,"Variable rate, outstanding balances, residential mortgages, insured",Interest rate,Percent,239,units,0,v122667788,1.14.2,3.64,,,,2
+2026-09,Canada,2016A000011124,"Fixed rate, outstanding balances, residential mortgages, insured, less than 1 year",Dollars,Dollars,81,millions,6,v122667738,1.15.1,4461,,,,0
+2026-09,Canada,2016A000011124,"Fixed rate, outstanding balances, residential mortgages, insured, less than 1 year",Interest rate,Percent,239,units,0,v122667789,1.15.2,4.98,,,,2
+2026-09,Canada,2016A000011124,"Fixed rate, outstanding balances, residential mortgages, insured, from 1 to less than 3 years",Dollars,Dollars,81,millions,6,v122667739,1.16.1,20478,,,,0
+2026-09,Canada,2016A000011124,"Fixed rate, outstanding balances, residential mortgages, insured, from 1 to less than 3 years",Interest rate,Percent,239,units,0,v122667790,1.16.2,4.04,,,,2
+2026-09,Canada,2016A000011124,"Fixed rate, outstanding balances, residential mortgages, insured, from 3 to less than 5 years",Dollars,Dollars,81,millions,6,v122667740,1.17.1,121526,,,,0
+2026-09,Canada,2016A000011124,"Fixed rate, outstanding balances, residential mortgages, insured, from 3 to less than 5 years",Interest rate,Percent,239,units,0,v122667791,1.17.2,4.18,,,,2
+2026-09,Canada,2016A000011124,"Fixed rate, outstanding balances, residential mortgages, insured, 5 years and over",Dollars,Dollars,81,millions,6,v122667741,1.18.1,141178,,,,0
+2026-09,Canada,2016A000011124,"Fixed rate, outstanding balances, residential mortgages, insured, 5 years and over",Interest rate,Percent,239,units,0,v122667792,1.18.2,4.10,,,,2
+2026-09,Canada,2016A000011124,"Total, outstanding balances, residential mortgages, uninsured",Dollars,Dollars,81,millions,6,v122667742,1.19.1,1255300,,,,0
+2026-09,Canada,2016A000011124,"Total, outstanding balances, residential mortgages, uninsured",Interest rate,Percent,239,units,0,v122667793,1.19.2,4.20,,,,2
+2026-09,Canada,2016A000011124,"Variable rate, outstanding balances, residential mortgages, uninsured",Dollars,Dollars,81,millions,6,v122667743,1.20.1,498306,,,,0
+2026-09,Canada,2016A000011124,"Variable rate, outstanding balances, residential mortgages, uninsured",Interest rate,Percent,239,units,0,v122667794,1.20.2,3.77,,,,2
+2026-09,Canada,2016A000011124,"Fixed rate, outstanding balances, residential mortgages, uninsured, less than 1 year",Dollars,Dollars,81,millions,6,v122667744,1.21.1,20506,,,,0
+2026-09,Canada,2016A000011124,"Fixed rate, outstanding balances, residential mortgages, uninsured, less than 1 year",Interest rate,Percent,239,units,0,v122667795,1.21.2,6.18,,,,2
+2026-09,Canada,2016A000011124,"Fixed rate, outstanding balances, residential mortgages, uninsured, from 1 to less than 3 years",Dollars,Dollars,81,millions,6,v122667745,1.22.1,89782,,,,0
+2026-09,Canada,2016A000011124,"Fixed rate, outstanding balances, residential mortgages, uninsured, from 1 to less than 3 years",Interest rate,Percent,239,units,0,v122667796,1.22.2,4.81,,,,2
+2026-09,Canada,2016A000011124,"Fixed rate, outstanding balances, residential mortgages, uninsured, from 3 to less than 5 years",Dollars,Dollars,81,millions,6,v122667746,1.23.1,475250,,,,0
+2026-09,Canada,2016A000011124,"Fixed rate, outstanding balances, residential mortgages, uninsured, from 3 to less than 5 years",Interest rate,Percent,239,units,0,v122667797,1.23.2,4.40,,,,2
+2026-09,Canada,2016A000011124,"Fixed rate, outstanding balances, residential mortgages, uninsured, 5 years and more",Dollars,Dollars,81,millions,6,v122667747,1.24.1,171456,,,,0
+2026-09,Canada,2016A000011124,"Fixed rate, outstanding balances, residential mortgages, uninsured, 5 years and more",Interest rate,Percent,239,units,0,v122667798,1.24.2,4.36,,,,2
+2026-09,Canada,2016A000011124,"Total, funds advanced, variable rate mortgages",Dollars,Dollars,81,millions,6,v122667748,1.25.1,20650,,,,0
+2026-09,Canada,2016A000011124,"Total, funds advanced, variable rate mortgages",Interest rate,Percent,239,units,0,v122667799,1.25.2,3.89,,,,2
+2026-09,Canada,2016A000011124,"Funds advanced, closed non-convertible variable rate mortgages",Dollars,Dollars,81,millions,6,v122667749,1.26.1,10185,,,,0
+2026-09,Canada,2016A000011124,"Funds advanced, closed non-convertible variable rate mortgages",Interest rate,Percent,239,units,0,v122667800,1.26.2,3.77,,,,2
+2026-09,Canada,2016A000011124,"Funds advanced, closed convertible variable rate mortgages",Dollars,Dollars,81,millions,6,v122667750,1.27.1,9695,,,,0
+2026-09,Canada,2016A000011124,"Funds advanced, closed convertible variable rate mortgages",Interest rate,Percent,239,units,0,v122667801,1.27.2,3.75,,,,2
+2026-09,Canada,2016A000011124,"Funds advanced, open variable rate mortgages",Dollars,Dollars,81,millions,6,v122667751,1.28.1,770,,,,0
+2026-09,Canada,2016A000011124,"Funds advanced, open variable rate mortgages",Interest rate,Percent,239,units,0,v122667802,1.28.2,7.13,,,,2
+2026-09,Canada,2016A000011124,"Total, funds advanced for non-mortgage loans, consumer credit",Dollars,Dollars,81,millions,6,v122667752,1.29.1,26545,,,,0
+2026-09,Canada,2016A000011124,"Total, funds advanced for non-mortgage loans, consumer credit",Interest rate,Percent,239,units,0,v122667803,1.29.2,5.91,,,,2
+2026-09,Canada,2016A000011124,"Funds advanced for non-mortgage loans, consumer credit, personal loan plans",Dollars,Dollars,81,millions,6,v122667753,1.30.1,4343,,,,0
+2026-09,Canada,2016A000011124,"Funds advanced for non-mortgage loans, consumer credit, personal loan plans",Interest rate,Percent,239,units,0,v122667804,1.30.2,7.83,,,,2
+2026-09,Canada,2016A000011124,"Funds advanced for non-mortgage loans, personal loan plans, consumer credit, Of which are auto loans",Dollars,Dollars,81,millions,6,v122667754,1.31.1,3664,,,,0
+2026-09,Canada,2016A000011124,"Funds advanced for non-mortgage loans, personal loan plans, consumer credit, Of which are auto loans",Interest rate,Percent,239,units,0,v122667805,1.31.2,6.47,,,,2
+2026-09,Canada,2016A000011124,"Funds advanced for non-mortgage loans, consumer credit, personal lines of credit, secured",Dollars,Dollars,81,millions,6,v122667755,1.32.1,15949,,,,0
+2026-09,Canada,2016A000011124,"Funds advanced for non-mortgage loans, consumer credit, personal lines of credit, secured",Interest rate,Percent,239,units,0,v122667806,1.32.2,4.00,,,,2
+2026-09,Canada,2016A000011124,"Funds advanced for non-mortgage loans, consumer credit, personal lines of credit, unsecured",Dollars,Dollars,81,millions,6,v122667756,1.33.1,4114,,,,0
+2026-09,Canada,2016A000011124,"Funds advanced for non-mortgage loans, consumer credit, personal lines of credit, unsecured",Interest rate,Percent,239,units,0,v122667807,1.33.2,7.70,,,,2
+2026-09,Canada,2016A000011124,"Funds advanced for non-mortgage loans, consumer credit, other personal",Dollars,Dollars,81,millions,6,v122667757,1.34.1,2140,,,,0
+2026-09,Canada,2016A000011124,"Funds advanced for non-mortgage loans, consumer credit, other personal",Interest rate,Percent,239,units,0,v122667808,1.34.2,12.89,,,,2
+2026-09,Canada,2016A000011124,"Total, outstanding balances for non-mortgage loans, consumer credit",Dollars,Dollars,81,millions,6,v122667758,1.35.1,716382,,,,0
+2026-09,Canada,2016A000011124,"Total, outstanding balances for non-mortgage loans, consumer credit",Interest rate,Percent,239,units,0,v122667809,1.35.2,7.93,,,,2
+2026-09,Canada,2016A000011124,"Outstanding balances for non-mortgage loans, consumer credit, personal loan plans",Dollars,Dollars,81,millions,6,v122667759,1.36.1,125156,,,,0
+2026-09,Canada,2016A000011124,"Outstanding balances for non-mortgage loans, consumer credit, personal loan plans",Interest rate,Percent,239,units,0,v122667810,1.36.2,7.52,,,,2
+2026-09,Canada,2016A000011124,"Outstanding balances for non-mortgage loans, consumer credit, personal loan plans, Of which are auto loans",Dollars,Dollars,81,millions,6,v122667760,1.37.1,111952,,,,0
+2026-09,Canada,2016A000011124,"Outstanding balances for non-mortgage loans, consumer credit, personal loan plans, Of which are auto loans",Interest rate,Percent,239,units,0,v122667811,1.37.2,6.82,,,,2
+2026-09,Canada,2016A000011124,"Outstanding balances for non-mortgage loans, consumer credit, credit card loans",Dollars,Dollars,81,millions,6,v122667761,1.38.1,110317,,,,0
+2026-09,Canada,2016A000011124,"Outstanding balances for non-mortgage loans, consumer credit, credit card loans",Interest rate,Percent,239,units,0,v122667812,1.38.2,21.43,,,,2
+2026-09,Canada,2016A000011124,"Outstanding balances for non-mortgage loans, consumer credit, personal lines of credit, secured",Dollars,Dollars,81,millions,6,v122667762,1.39.1,382876,,,,0
+2026-09,Canada,2016A000011124,"Outstanding balances for non-mortgage loans, consumer credit, personal lines of credit, secured",Interest rate,Percent,239,units,0,v122667813,1.39.2,3.89,,,,2
+2026-09,Canada,2016A000011124,"Outstanding balances for non-mortgage loans, consumer credit, personal lines of credit, unsecured",Dollars,Dollars,81,millions,6,v122667763,1.40.1,75885,,,,0
+2026-09,Canada,2016A000011124,"Outstanding balances for non-mortgage loans, consumer credit, personal lines of credit, unsecured",Interest rate,Percent,239,units,0,v122667814,1.40.2,8.36,,,,2
+2026-09,Canada,2016A000011124,"Outstanding balances for non-mortgage loans, consumer credit, other personal",Dollars,Dollars,81,millions,6,v122667764,1.41.1,22147,,,,0
+2026-09,Canada,2016A000011124,"Outstanding balances for non-mortgage loans, consumer credit, other personal",Interest rate,Percent,239,units,0,v122667815,1.41.2,11.40,,,,2
+2026-09,Canada,2016A000011124,"Total, funds advanced, business loans",Dollars,Dollars,81,millions,6,v122667765,1.42.1,170207,,,,0
+2026-09,Canada,2016A000011124,"Total, funds advanced, business loans",Interest rate,Percent,239,units,0,v122667816,1.42.2,4.45,,,,2
+2026-09,Canada,2016A000011124,"Funds advanced, business loans, to regulated non-bank financial institutions",Dollars,Dollars,81,millions,6,v122667766,1.43.1,8916,,,,0
+2026-09,Canada,2016A000011124,"Funds advanced, business loans, to regulated non-bank financial institutions",Interest rate,Percent,239,units,0,v122667817,1.43.2,4.00,,,,2
+2026-09,Canada,2016A000011124,"Funds advanced, business loans, lease receivables",Dollars,Dollars,81,millions,6,v122667767,1.44.1,720,,,,0
+2026-09,Canada,2016A000011124,"Funds advanced, business loans, lease receivables",Interest rate,Percent,239,units,0,v122667818,1.44.2,5.78,,,,2
+2026-09,Canada,2016A000011124,"Funds advanced, business loans, loans to individuals and others for business purposes",Dollars,Dollars,81,millions,6,v122667768,1.45.1,153574,,,,0
+2026-09,Canada,2016A000011124,"Funds advanced, business loans, loans to individuals and others for business purposes",Interest rate,Percent,239,units,0,v122667819,1.45.2,4.44,,,,2
+2026-09,Canada,2016A000011124,"Funds advanced, business loans, non-residential mortgages",Dollars,Dollars,81,millions,6,v122667769,1.46.1,4656,,,,0
+2026-09,Canada,2016A000011124,"Funds advanced, business loans, non-residential mortgages",Interest rate,Percent,239,units,0,v122667820,1.46.2,5.30,,,,2
+2026-09,Canada,2016A000011124,"Total, outstanding balances, business loans",Dollars,Dollars,81,millions,6,v122667770,1.47.1,949456,,,,0
+2026-09,Canada,2016A000011124,"Total, outstanding balances, business loans",Interest rate,Percent,239,units,0,v122667821,1.47.2,4.69,,,,2
+2026-09,Canada,2016A000011124,"Outstanding balances, business loans, to regulated non-bank financial institutions",Dollars,Dollars,81,millions,6,v122667771,1.48.1,20568,,,,0
+2026-09,Canada,2016A000011124,"Outstanding balances, business loans, to regulated non-bank financial institutions",Interest rate,Percent,239,units,0,v122667822,1.48.2,4.21,,,,2
+2026-09,Canada,2016A000011124,"Outstanding balances, business loans, lease receivables",Dollars,Dollars,81,millions,6,v122667772,1.49.1,17545,,,,0
+2026-09,Canada,2016A000011124,"Outstanding balances, business loans, lease receivables",Interest rate,Percent,239,units,0,v122667823,1.49.2,6.01,,,,2
+2026-09,Canada,2016A000011124,"Outstanding balances, business loans, loans to individuals and others for business purposes",Dollars,Dollars,81,millions,6,v122667773,1.50.1,711472,,,,0
+2026-09,Canada,2016A000011124,"Outstanding balances, business loans, loans to individuals and others for business purposes",Interest rate,Percent,239,units,0,v122667824,1.50.2,4.76,,,,2
+2026-09,Canada,2016A000011124,"Outstanding balances, business loans, non-residential mortgages",Dollars,Dollars,81,millions,6,v122667774,1.51.1,104295,,,,0
+2026-09,Canada,2016A000011124,"Outstanding balances, business loans, non-residential mortgages",Interest rate,Percent,239,units,0,v122667825,1.51.2,4.84,,,,2
